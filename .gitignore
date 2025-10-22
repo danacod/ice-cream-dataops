@@ -1,0 +1,50 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+
+# Virtual environments
+venv/
+.env/
+.envrc
+*.env
+
+# Jupyter notebooks
+.ipynb_checkpoints
+
+# IDE settings
+.vscode/
+.idea/
+
+# Cognite CDF specific
+config.json
+config.yaml
+secrets.json
+secrets.yaml
+*.cdfconfig
+*.cdfcache
+
+# OS-specific
+.DS_Store
+Thumbs.db
+# Test and coverage
+.coverage
+htmlcov/
+.tox/
+.pytest_cache/
+
+# Pipenv
+Pipfile.lock
+
+# Poetry
+poetry.lock
+
+# Others
+*.bak
+*.tmp
+ 
